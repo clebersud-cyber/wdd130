@@ -14,12 +14,13 @@
 body {
     font-family: var(--fonte-body);
     color: var(--cor-destaque1);
+    background-color: #ffffff;
 }
 
 header,
 main,
 footer {
-    width: 840px;
+    max-width: 840px;
     margin: 0 auto;
 }
 
@@ -30,38 +31,56 @@ h2 {
     text-align: center;
 }
 
-nav,
-p,
-section,
-article {
-    margin: 16px;
-    padding: 8px;
+/* HEADER */
+
+header {
+    display: grid;
+    grid-template-columns: 180px 1fr;
+    align-items: center;
+    background-color: #e8f4ff;
+    padding: 15px;
 }
 
-.redes-sociais a {
+header img {
+    width: 120px;
+}
+
+header nav {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+header nav a {
     text-decoration: none;
+    color: var(--cor-primaria);
+    font-weight: bold;
+    padding: 10px;
+}
+
+header nav a:hover {
+    color: var(--cor-destaque1);
 }
 
 /* HERO */
 
 .hero {
     position: relative;
+    margin-bottom: 60px;
 }
 
-.hero img {
-    display: block;
+.hero > img {
     width: 100%;
-    height: auto;
+    display: block;
 }
 
 .hero h1 {
     position: absolute;
     top: 20px;
+    left: 0;
     width: 100%;
-    padding: 16px;
-    text-align: center;
-    opacity: 0.8;
-    background-color: var(--cor-destaque1);
+    padding: 15px;
+    background-color: rgba(38, 70, 83, 0.85);
     color: white;
 }
 
@@ -71,12 +90,92 @@ article {
     left: 20px;
     right: 20px;
     background-color: rgba(255, 255, 255, 0.85);
-    color: #000;
+    padding: 15px;
 }
 
 .hero article img {
     float: right;
-    width: 125px;
+    width: 120px;
     margin-left: 15px;
     border: 2px solid var(--cor-primaria);
+}
+
+/* HISTÓRIA */
+
+.historia {
+    margin-top: 40px;
+    padding: 20px;
+}
+
+.historia h2 {
+    margin-bottom: 20px;
+}
+
+.historia-conteudo {
+    display: grid;
+    grid-template-columns: 1fr 250px 1fr;
+    gap: 20px;
+    align-items: center;
+}
+
+.historia-conteudo img {
+    width: 100%;
+    border-radius: 6px;
+}
+
+/* AVENTURAS */
+
+.aventuras {
+    padding: 20px;
+}
+
+.aventuras h2 {
+    margin-bottom: 25px;
+}
+
+.galeria {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.galeria figure {
+    flex: 1;
+    text-align: center;
+}
+
+.galeria img {
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.galeria figcaption {
+    margin-top: 8px;
+    font-size: 0.9rem;
+}
+
+/* FOOTER */
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 0;
+    margin-top: 30px;
+}
+
+.redes-sociais {
+    display: flex;
+    gap: 12px;
+}
+
+.redes-sociais img {
+    width: 32px;
+    height: 32px;
+}
+
+.redes-sociais a {
+    text-decoration: none;
 }
