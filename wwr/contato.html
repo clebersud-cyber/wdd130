@@ -18,6 +18,7 @@
 <body>
 
     <header>
+
         <img src="imagens/imagem.png" alt="Logo da Raft Sul Adventure">
 
         <nav>
@@ -26,14 +27,17 @@
             <a href="passeios.html">Passeios</a>
             <a href="contato.html">Fale Conosco</a>
         </nav>
+
     </header>
 
     <main>
 
         <section class="contato-info">
-            <h1>Fale Conosco</h1>
+
+            <h1>Fale Conosco - Raft Sul Adventure</h1>
 
             <div class="empresa">
+
                 <h2>Informações da Empresa</h2>
 
                 <p><strong>Endereço:</strong> Rua das Corredeiras, 500 - Poços de Caldas - MG</p>
@@ -42,15 +46,18 @@
 
                 <p><strong>E-mail:</strong> contato@raftsuladventure.com.br</p>
 
-                <iframe <iframe
+                <iframe
                   src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d17619.13233034563!2d-46.538592578795495!3d-21.820232778552462!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1s%20Rua%20das%20Corredeiras%2C%20500%20-%20Po%C3%A7os%20de%20Caldas%20-%20MG!5e0!3m2!1spt-BR!2sbr!4v1796509728402!5m2!1spt-BR!2sbr"
-                  width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
-                  referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                  width="600" height="450" allowfullscreen="" loading="lazy"
+                  referrerpolicy="strict-origin-when-cross-origin">
                 </iframe>
+
             </div>
+
         </section>
 
         <section class="funcionarios">
+
             <h2>Nossa Equipe</h2>
 
             <div class="equipe">
@@ -71,6 +78,7 @@
                 </figure>
 
             </div>
+
         </section>
 
         <section class="formulario-contato">
@@ -86,30 +94,32 @@
                 <input type="email" id="email" name="email" required>
 
                 <fieldset>
+
                     <legend>Finalidade da Mensagem</legend>
 
-                    <label>
-                        <input type="radio" name="assunto" value="consulta-geral">
+                    <label for="consulta">
+                        <input type="radio" id="consulta" name="assunto" value="consulta-geral"
+                          required>
                         Consulta Geral
                     </label>
 
-                    <label>
-                        <input type="radio" name="assunto" value="reserva">
+                    <label for="reserva">
+                        <input type="radio" id="reserva" name="assunto" value="reserva">
                         Pergunta sobre Reserva
                     </label>
 
-                    <label>
-                        <input type="radio" name="assunto" value="sugestao">
+                    <label for="sugestao">
+                        <input type="radio" id="sugestao" name="assunto" value="sugestao">
                         Sugestão de Site
                     </label>
 
                 </fieldset>
 
                 <label for="mensagem">Mensagem</label>
-                <textarea id="mensagem" name="mensagem" rows="6"></textarea>
+                <textarea id="mensagem" name="mensagem" rows="6" required></textarea>
 
-                <label class="newsletter">
-                    <input type="checkbox" name="newsletter">
+                <label class="newsletter" for="newsletter">
+                    <input type="checkbox" id="newsletter" name="newsletter">
                     Quero receber a newsletter mensal
                 </label>
 
@@ -130,15 +140,15 @@
         <nav class="redes-sociais">
 
             <a href="https://facebook.com">
-                <img src="imagens/facebook.png" alt="Facebook">
+                <img src="imagens/facebook.png" alt="Ícone do Facebook">
             </a>
 
             <a href="https://instagram.com">
-                <img src="imagens/instagram.jpg" alt="Instagram">
+                <img src="imagens/instagram.jpg" alt="Ícone do Instagram">
             </a>
 
             <a href="https://youtube.com">
-                <img src="imagens/youtube.jpg" alt="YouTube">
+                <img src="imagens/youtube.jpg" alt="Ícone do YouTube">
             </a>
 
         </nav>
